@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can the General Public Teach Robots Using VLAs?</title>
+  <meta name="description" content="An HRI 2027 user study of how younger and older adults command and teach a robot controlled by a vision-language-action model, using GELLO and VR teleoperation.">
+  <meta property="og:title" content="Can the General Public Teach Robots Using Vision-Language-Action Models?">
+  <meta property="og:description" content="Two within-subjects studies (24 younger adults, 12 older adults) on commanding and teaching a VLA-controlled robot.">
+  <meta property="og:image" content="assets/img/study-design.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="toc" aria-label="Contents">
+  <h3>Content</h3>
+  <hr>
+  <ul>
+    <li><a href="#questions">Research Questions</a></li>
+    <li><a href="#design">Study Design</a></li>
+    <li><a href="#phase1">Commanding a VLA</a></li>
+    <li><a href="#phase2">Teaching a VLA</a></li>
+    <li><a href="#results">Key Results</a></li>
+    <li><a href="#bibtex-box">BibTeX</a></li>
+  </ul>
+</nav>
+
+<div class="main" id="top">
+<header>
+  <h1><span class="line">Can the General Public Teach Robots Using</span> <span class="line">Vision-Language-Action Models?</span></h1>
+  <p class="subtitle">A study on the utility of VLAs and data collection interfaces for diverse user populations</p>
+
+  <div class="authors">
+    <p class="names">
+      <span class="row">Weiwei Gu*, Prabin Kumar Rath*, Prabhath Adireddi, Kartikay Milind Pangaonkar, Anmol Gupta,</span>
+      <span class="row last"><span>Anant Sah, Anudeep Sai Gottapu, Nakul Gopalan</span> <span class="note">(*: equal contribution)</span></span>
+    </p>
+    <img class="affil-logo" src="assets/img/asu-logo.svg" width="512" height="97" alt="Arizona State University">
+    <p class="venue">Conference on Human-Robot Interaction (HRI) 2027</p>
+  </div>
+
+  <figure style="margin-bottom:22px">
+    <div class="frame">
+      <img src="assets/img/study-design.webp" width="1846" height="747"
+           alt="Study design in three parts. Left: a participant either does a tabletop task by hand (A) or tells a VLA-controlled robot to do it by voice (B). Middle: participants teach the robot with a Quest 3 VR controller and with a GELLO leader arm. Right: participants fill in surveys and take part in a post-study interview.">
+    </div>
+    <figcaption>We conduct a two phase user study. In Phase 1, people compare doing a task themselves with commanding a pre-trained VLA to do it. In Phase 2, they collect demonstrations with two teleoperation systems to teach the robot new tasks. They then rate the experience and the trained robot in surveys and an interview.</figcaption>
+  </figure>
+
+  <div class="quick-links">
+    <a href="paper.pdf" target="_blank" rel="noopener">[pdf]</a>
+    <a href="https://arxiv.org/abs/2612.02385" target="_blank" rel="noopener">[arxiv]</a>
+    <a href="https://github.com/prabinrath/lerobot/tree/vla_hri" target="_blank" rel="noopener">[code]</a>
+    <a href="#bibtex-box">[bibtex]</a>
+  </div>
+</header>
+
+<main>
+
+<section id="questions">
+  <div>
+    <div class="tagline">Research Questions.</div>
+    <div class="prose">
+      <p>Recently, vision-language-action (VLA) models have shown promising capabilities for learning general-purpose robotic behaviors from large-scale expert demonstrations and few-shot fine-tuning. However, little has been studied about how effectively people can interact with VLA systems, and teach novel skills to robots using these general-purpose models. We investigate these questions with a state-of-the-art VLA and two widely used robot demonstration interfaces, GELLO and a VR headset, through two separate within-subjects experiments targeting <span class="ya">younger adults (YA)</span> and <span class="oa">older adults (OA)</span>.</p>
+      <ul class="rq-list">
+        <li><span class="rq">RQ1</span><div>How effectively can general users command VLA models to perform everyday tabletop manipulation tasks?</div></li>
+        <li><span class="rq">RQ2</span><div>Do general users prefer instructing a robot to perform standard tabletop manipulation tasks or doing the tasks themselves?</div></li>
+        <li><span class="rq">RQ3</span><div>How effectively can general users teach new tasks to VLA models through different interfaces?</div></li>
+        <li><span class="rq">RQ4</span><div>What are users' subjective perceptions of different robot teaching interfaces, and how much time and effort are they willing to spend teaching a VLA?</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="design">
+  <div>
+    <div class="tagline">Study Design.</div>
+    <div class="prose">
+      <p>Participants had little prior robotics experience: 0.79 years on average for <span class="ya">younger adults</span> and 0.08 years for <span class="oa">older adults</span>.</p>
+      <div class="tiles">
+        <div class="tile ya has-icon"><svg id="ico-ya" class="who" fill="currentColor" fill-rule="evenodd" aria-hidden="true" viewBox="0 0 115.65 122.88"><path d="M23.41,21.8C39.39,2,57.82-8.7,71.65,8.87,88.32,9.75,95,36.23,81.71,47.38c0,.22,0,.44-.08.66a7.22,7.22,0,0,1,1.54-.3,5.05,5.05,0,0,1,2.72.51,3.9,3.9,0,0,1,1.9,2.3,7.06,7.06,0,0,1-.09,4l-.06.17-2,5.73a4.35,4.35,0,0,1-1.32,2.16,3.85,3.85,0,0,1-2.82.68l-.58-.06c-.13,6.57-3.34,9.59-7.53,13.53,3.31,11.14,11.76,12.87,20,14.57,11.28,2.31,22.25,3.09,22.25,24.81v5.19a1.59,1.59,0,0,1-1.59,1.59H1.59A1.59,1.59,0,0,1,0,121.29V116.6C0,93.91,11.69,93.71,23.57,92c8.61-1.22,17.35-2.46,20.58-13.55L44,78.33,42.4,77l0,0c-4.11-3.54-7.54-6.51-8.19-13.72H33.8a4.87,4.87,0,0,1-2.42-.64,6.61,6.61,0,0,1-2.67-3.23,14.75,14.75,0,0,1-1.07-4.87v0c0-.51,0-1.5,0-2.44s.07-1.64.13-2.09a1.25,1.25,0,0,1,.11-.39c.86-2.41,2.18-3.19,3.92-3.14l-1.15-.76c-.62-7.78,1.2-21.28-7.24-23.83ZM36.62,92.23a38.83,38.83,0,0,0,21.54,5.71A37.41,37.41,0,0,0,80,90.43a19.45,19.45,0,0,1-9.08-11,17,17,0,0,1-5.41,3.23,17.1,17.1,0,0,1-12.43,1,17.8,17.8,0,0,1-5.55-2.18c-.28-.17-.56-.36-.84-.55-2.15,6.14-5.78,9.41-10.08,11.32Zm46.58-.34-.17.17a40.34,40.34,0,0,1-24.8,9,41.73,41.73,0,0,1-25.36-7.56A72.38,72.38,0,0,1,24,95.18C13.5,96.66,3.18,96.66,3.18,116.6v3.1H112.47v-3.6c0-19.14-9.71-19.67-19.7-21.71a62,62,0,0,1-9.57-2.5ZM70.4,75.16l.19-.18.58-.54c4.07-3.82,7.06-6.63,6.48-13.49a1.6,1.6,0,0,1,.27-1,1.58,1.58,0,0,1,2.19-.45,4.06,4.06,0,0,0,.85.44,2.2,2.2,0,0,0,.68.15,3.15,3.15,0,0,0,.69,0,3.41,3.41,0,0,0,.3-.74l2-5.71a3.91,3.91,0,0,0,.13-2.12.73.73,0,0,0-.37-.47,1.83,1.83,0,0,0-1-.14,5.75,5.75,0,0,0-2.82,1.17,1.55,1.55,0,0,1-1.24.32,1.58,1.58,0,0,1-1.3-1.83c1.5-8.72.81-14.4-1-18.27a15.57,15.57,0,0,0-7-7c-6.25,4.78-10.64,5.33-15,5.87-3.63.45-7.25.9-12,4.21a11.59,11.59,0,0,0-4.58,5.71,14.39,14.39,0,0,0-.2,7.79,1.58,1.58,0,0,1-2.07,1.93l-.23-.08c-.43-.16-.85-.32-1.21-.44-1.88-.66-3.21-1-3.72.21,0,.39-.07,1-.08,1.57,0,.86,0,1.75,0,2.22v0a11.53,11.53,0,0,0,.83,3.77,3.61,3.61,0,0,0,1.31,1.74,2,2,0,0,0,.9.23,4.6,4.6,0,0,0,1.3-.22,1.5,1.5,0,0,1,.47-.08,1.58,1.58,0,0,1,1.62,1.54c.17,7.16,3.34,9.91,7.19,13.23l0,0L46.08,76a21.11,21.11,0,0,0,7.83,4.62,18.66,18.66,0,0,0,6.19.2,19.53,19.53,0,0,0,4.07-1A20.33,20.33,0,0,0,69.53,76l.87-.83ZM67.75,46.74a2.63,2.63,0,1,1-2.62,2.63,2.63,2.63,0,0,1,2.62-2.63ZM55.11,62.43a1.17,1.17,0,0,1-.4-.78,1.11,1.11,0,0,1,.27-.84,1.14,1.14,0,0,1,1.63-.15,1.93,1.93,0,0,0,.57.33,2,2,0,0,0,.62.13,2.14,2.14,0,0,0,.64-.12,2.61,2.61,0,0,0,.58-.33l0,0a1.17,1.17,0,0,1,1.6.16l0,.05a1.15,1.15,0,0,1,.24.83,1.17,1.17,0,0,1-.42.78,4.48,4.48,0,0,1-1.3.74,4,4,0,0,1-1.44.26,4.47,4.47,0,0,1-1.4-.28,4.14,4.14,0,0,1-1.25-.73ZM47.88,46.74a2.63,2.63,0,1,1-2.63,2.63,2.63,2.63,0,0,1,2.63-2.63ZM49.3,66.32h16c1.49,0,1.88.73,1.38,1.82-4.29,9.68-18.43,4.91-18.61-.13a1.5,1.5,0,0,1,1.19-1.69ZM73.74,45.45a1.15,1.15,0,0,1-.24,1.6,1.13,1.13,0,0,1-1.59-.23A5.17,5.17,0,0,0,69,44.71,6.16,6.16,0,0,0,65.6,45a1.14,1.14,0,1,1-.72-2.17,8.28,8.28,0,0,1,4.62-.37,7.5,7.5,0,0,1,4.24,3Zm-27.59-3a8.28,8.28,0,0,1,4.62.37A1.14,1.14,0,1,1,50.05,45a6.06,6.06,0,0,0-3.38-.31,5.17,5.17,0,0,0-2.93,2.11,1.13,1.13,0,0,1-1.59.23,1.15,1.15,0,0,1-.24-1.6,7.43,7.43,0,0,1,4.24-3Zm5.1,27.27-.72-1.88H64.47l-.63,1.88Z"/></svg><div><div class="big num">24</div><div class="what"><span class="ya">younger adults</span>, mean age 25.2. About 2.5 hours over two days.</div></div></div>
+        <div class="tile oa has-icon"><svg id="ico-oa" class="who" fill="currentColor" fill-rule="evenodd" aria-hidden="true" clip-rule="evenodd" stroke="currentColor" stroke-width="290" stroke-linejoin="round" viewBox="0 0 51630.9 48065.66"><g><path  fill-rule="nonzero" d="M15158.97 18565.12c33.55,930.19 162.89,1753.66 425.53,2429.99 293.26,757.31 760.26,1330.99 1456.36,1659.76 203.39,95.78 328.8,290.29 346.57,498.64 173.76,1965.81 633.88,3526.7 1398.1,4665.23 733.6,1094 1763.43,1804.9 3101.29,2115.83 88.86,19.85 167.87,58.24 235.99,110.58 1226.3,901.46 2442.71,1328.99 3645.3,1316.26 1210.51,-11.95 2436.82,-469.98 3677.92,-1333.92 99.72,-69.13 213.27,-104.75 325.84,-108.73 1103.85,-78.01 2042.83,-589.44 2812.99,-1538.21 825.34,-1018.93 1469.18,-2533.57 1926.34,-4549.76 24.69,-109.6 78.01,-206.44 151.08,-282.38 793.84,-845.15 1297.4,-1716.01 1565.86,-2605.62 234.09,-771.24 293.35,-1563.98 214.34,-2372.64 -2357.82,-320.89 -4232.8,-1287.52 -5734.59,-2772.51 -1209.51,-1196.7 -2169.22,-2725.13 -2940.36,-4519.15 -793.83,1786.04 -2199.84,3279.02 -3999.76,4447.07 -2356.86,1528.44 -5395.96,2500.97 -8608.81,2839.54zm12213.32 1707.59l0.98 22.7c0,76.04 -17.74,149.09 -49.34,213.27 -25.69,266.5 35.55,577.62 185.62,931l2.96 7.98c210.31,489.66 599.31,940.96 1092.01,1275.59 472.95,320.89 1040.69,533.26 1637.03,567.75 647.74,37.61 1348.76,-162.84 1905.63,-552.82 486.77,-342.64 858.99,-830.38 972.54,-1425.78 92.8,-488.73 50.35,-916.25 -131.33,-1251.07 -173.78,-315.85 -479.85,-566.65 -924.16,-724.62 -258.7,-91.94 -542.05,-151.08 -836.29,-189.59 -310.03,-41.45 -630.95,-60.22 -949.84,-70.07 -350.53,-9.88 -702.03,15.67 -1038.7,76.01 -330.79,59.24 -650.7,153.04 -942.95,278.42l-6.81 2.96c-467.12,199.44 -769.17,463.06 -896.62,782l-20.63 56.28 -0.11 0zm-2262.04 -459.12l1460.32 0c231.04,-523.41 689.18,-935.02 1360.56,-1223.33l6.91 -2.96c349.55,-149.09 736.6,-262.64 1140.41,-334.71 399.9,-71.2 814.57,-102.69 1224.35,-89.87 348.54,9.88 702,31.59 1043.62,76.04 356.46,47.39 703.01,120.46 1021.94,234 671.4,237.96 1145.33,635.84 1425.74,1151.24 284.36,527.27 358.42,1160.17 226.12,1857.24 -161.93,852.1 -676.35,1536.25 -1346.76,2006.31 -724.73,506.5 -1637.06,767.15 -2482.25,717.78 -768.16,-44.41 -1495.85,-315.03 -2100.13,-724.7 -635.83,-432.56 -1141.39,-1021.91 -1419.81,-1670.61l-4.92 -10.86c-154.06,-360.38 -239.94,-702 -259.68,-1022.02l-1132.51 0c-20.74,320.02 -106.64,661.64 -259.68,1022.02l-4.95 10.86c-279.41,648.7 -783.95,1238.05 -1419.79,1670.61 -605.24,409.67 -1332.93,680.29 -2101.11,724.7 -844.21,49.37 -1756.51,-211.28 -2480.26,-717.78 -671.4,-469.98 -1185.8,-1154.21 -1347.74,-2006.31 -132.3,-697.07 -58.25,-1329.97 227.1,-1856.23 278.42,-516.41 752.38,-914.29 1423.76,-1152.25 319.9,-113.55 665.5,-186.62 1022.91,-234 341.62,-44.45 694.11,-66.16 1043.65,-76.04 409.75,-12.82 824.45,18.67 1224.32,89.87 402.86,72.07 789.88,185.62 1140.41,334.71l6.92 2.96c670.39,288.31 1128.54,699.92 1360.55,1223.33zm-753.36 699.03c-33.58,-65.15 -51.36,-139.21 -51.36,-217.21l0 -27.62 -18.75 -51.36c-126.36,-318.93 -429.48,-582.55 -896.49,-782l-6.92 -2.96c-292.25,-125.39 -612.15,-219.18 -942.92,-278.42 -336.7,-60.34 -687.23,-85.9 -1037.72,-76.01 -318.92,9.85 -640.82,28.63 -950.84,70.07 -293.24,38.51 -576.61,97.65 -835.31,189.59 -444.32,157.97 -751.37,408.77 -923.16,724.62 -182.67,334.82 -225.14,762.34 -132.32,1251.07 112.57,595.4 485.78,1083.14 973.53,1425.78 554.9,389.98 1256.93,590.44 1903.65,552.82 596.38,-34.49 1165.09,-246.86 1638.04,-567.75 651.98,-442.83 1360.5,-1350.54 1280.57,-2210.62zm-4212.05 766.2c-211.2,160.85 -512.63,120.66 -674.38,-89.84 -160.84,-211.2 -120.66,-512.66 89.84,-674.38 632.9,-483.91 1276.68,-710.89 1929.31,-703.01 647.71,6.92 1284.58,246.86 1909.56,696.1 215.05,154.13 264.43,453.4 110.3,668.44 -0.2,0.31 -0.39,0.58 -0.7,0.98 -154.92,215.35 -454.98,264.44 -670.41,109.6 -463.09,-332.73 -916.28,-510.45 -1356.64,-515.48 -435.44,-4.85 -881.72,159.06 -1336.89,507.59zm8756.89 0c-211.2,160.85 -512.75,120.66 -674.38,-89.84 -160.84,-211.2 -120.66,-512.66 89.84,-674.38 632.9,-483.91 1276.65,-710.89 1929.31,-703.01 648.68,6.92 1284.55,246.86 1909.56,696.1 215.05,154.13 264.41,453.4 110.3,668.44 -0.2,0.31 -0.5,0.58 -0.7,0.98 -154.83,215.35 -454.98,264.44 -670.44,109.6 -463.06,-332.73 -916.25,-510.45 -1356.61,-515.48 -435.44,-4.85 -881.72,159.06 -1336.89,507.59zm-11058.64 10414.16l-1132.97 2064.52 9101.96 6823.24 9110.81 -6883.9 -1610.44 -1590.88c-3917.48,4049.59 -11417.85,3598.44 -15469.36,-412.99zm33246.88 16372.67l-50546.92 0c-299.89,0 -543.05,-243.16 -543.05,-543.05l0 -860.44c0,-19.23 1.01,-38.23 2.96,-56.96 151.79,-11464.92 3154.16,-12516.47 12224.66,-15690.88 1366.27,-478.15 2874,-1005.84 4507.94,-1618 97.01,-36.13 197.82,-42.6 292.48,-24.04l0.28 -1.4 706.16 137.84c294.04,57.41 485.91,342.36 428.51,636.4 -21.97,112.59 -77.37,210.19 -153.8,284.55 -823.94,932.93 -1593.34,1898.13 -2301.27,2918.64 -544.32,784.73 -1053.06,1604.62 -1523.15,2470.74l2879.87 -70.31c131.83,-3.11 253.74,41.22 349.44,117.38l0.58 -0.73 8195.79 6545.04 8609.47 -6551.4c109.86,-83.88 241.52,-119.26 369.28,-109.62l2852.47 69.63c-461.74,-851.43 -960.67,-1657.83 -1493.95,-2429.77 -699.24,-1012.14 -1465.88,-1976.59 -2291.68,-2914.57 -156.26,-177.53 -175.55,-428.51 -66.16,-623.78l171.54 -353.71c122.92,-254.76 419.12,-369.61 678.8,-271.52 1775.74,673.42 3399.06,1244.97 4861.43,1759.82 9393.69,3307.19 12328.25,4340.4 12329.23,16637.08 0,298.74 -242.18,540.92 -540.92,540.92l0 2.13zm-50003.86 -1086.1l49460.71 0c-88.33,-11016.49 -2902.54,-12007.47 -11605.76,-15071.56 -1124.25,-395.81 -2344.17,-825.32 -3676.36,-1317.07 550.42,670.15 1075.7,1361.88 1574.01,2083.19 733.57,1061.85 1400.56,2176.45 1993.2,3366.46l-1.34 0.67c38.06,76.3 58.63,162.73 56.48,253.89 -7.03,298.74 -254.92,535.22 -553.66,528.19l-3606.9 -88.04 -8782.35 6682.96c-193.15,157.26 -476.16,164.93 -679.17,3.58l-8372.76 -6686.35 -3557.33 86.81c-98.68,10.13 -201.31,-6.63 -296.7,-54.1 -268.3,-133.52 -377.51,-459.31 -243.98,-727.6 601.02,-1205.84 1277.97,-2333.77 2022.74,-3407.43 488.81,-704.66 1006.4,-1384.24 1550.54,-2045.79 -1378,507.6 -2631.39,946.25 -3783.48,1349.45 -8533.63,2986.53 -11357.86,3975.64 -11499.28,14686.8 0.89,12.74 1.37,25.61 1.37,38.57l0 317.39zm32615.54 -18054.44c-56.17,75.32 -113.83,149.52 -172.85,222.62 -957.75,1180.88 -2133.71,1837.49 -3522.9,1973.73 -1395.16,942.95 -2804.11,1442.45 -4227.9,1456.36 -1440.55,13.83 -2870.21,-468.02 -4287.09,-1485.98 -1410.32,-353.52 -2539.85,-1077.62 -3396.87,-2159.17l-552.21 -808.53c-701.64,-1196.1 -1144.38,-2711.91 -1336.27,-4534.28 -829.37,-484.87 -1394.15,-1223.39 -1755.53,-2156.36 -354.47,-914.4 -505.52,-2014.22 -515.4,-3241.5 -15.78,-52.34 -24.69,-107.65 -25.66,-164.91 -33.59,-1225.3 34.57,-2395.43 208.35,-3504.12 174.75,-1116.81 458.1,-2172.22 853.08,-3162.52 840.23,-2110.01 2107,-3769.76 3710.48,-4960.6 -56.26,-59.14 -102.66,-131.25 -132.3,-213.19 -269.55,-747.54 -355.45,-1430.67 -267.56,-2052.71 89.84,-646.84 363.34,-1218.52 806.67,-1718.03 1221.35,-1378.44 3195.11,-2105.05 5250.76,-2334.1 2393.35,-267.6 4935.82,138.23 6510.67,967.49 1159.16,609.31 1963.85,1284.65 2345.97,2137.65 396.9,886.64 322.87,1896.82 -303.11,3131.01 -15.81,30.51 -32.6,58.28 -52.34,84.92 1969.78,1392.19 3516.97,3381.7 4359.19,5789.89 322.87,922.19 514.42,1880.92 566.76,2875.2 47.39,907.3 -19.76,1842.42 -206.36,2805.99 21.72,50.43 37.51,105.74 46.41,162.02 159.95,1105.85 113.55,2194.9 -209.32,3260.26 -308.07,1017.97 -866.92,2008.21 -1734.8,2963.06 -417.38,1776.8 -984.17,3206.41 -1698.46,4292.05l-261.38 373.75zm-1887.92 -23171.91c437.4,-869.84 509.5,-1536.32 270.54,-2070.59 -256.71,-573.57 -879.73,-1070.19 -1801.94,-1555.98 -1378.33,-724.73 -3646.3,-1075.22 -5810.6,-834.41 -1785.14,199.53 -3474.51,801.83 -4473.72,1929.39 -281.4,317.94 -455.17,677.34 -511.46,1079.2 -58.25,419.63 3.94,899.49 196.48,1441.53 1703.22,-982.41 3707.54,-1504.73 5928.09,-1546.2 2227.5,-42.55 4359.22,517.39 6202.61,1557.06zm-3787.5 20508.47c175.15,-224.02 498.69,-263.73 722.73,-88.56 218.01,170.23 262.34,482.21 100.71,706.65 -78.01,104.56 -164.89,200.34 -258.67,285.34 -626.01,571.69 -1646.93,810.63 -2674.78,770.04 -1004.16,-38.4 -2041.82,-342.49 -2732.01,-857.89l-33.56 -27.65c-127.37,-97.85 -241.9,-202.41 -342.6,-311.12 -191.36,-210.92 -175.96,-536.73 34.54,-728.67 210.42,-191.67 536.45,-176.44 728.09,33.94 0.19,0.2 0.39,0.5 0.58,0.71 60.23,66.16 128.35,128.35 202.41,185.61l28.64 19.76c524.28,392.95 1342.79,625.98 2149.46,656.49 782.97,30.71 1530.42,-125.31 1945.1,-504.43 50.35,-45.43 93.81,-92.83 129.36,-140.22zm-12909.73 -8917.83c2998.61,-327.8 5817.52,-1230.25 7988.73,-2638.22 2082.32,-1350.82 3564.36,-3166.48 4016.56,-5376.2 67.53,-328.98 388.84,-541.08 717.81,-473.93 218.22,44.44 386.07,201.43 453.21,397.9 803.71,2335.12 1855.25,4273.3 3273.08,5676.34 1276.68,1262.83 2863.37,2098.14 4850.91,2406.2 127.38,-760.26 169.84,-1495.85 132.3,-2206.76 -44.72,-865.03 -212.96,-1719.2 -499.59,-2536.54 -770.15,-2202.78 -2198.86,-4015.58 -4014.62,-5268.55 -1829.56,-1261.85 -4057.06,-1956.94 -6405.01,-1911.62 -2250.17,41.56 -4245.61,622.12 -5876.75,1719.09 -1588.66,1067.33 -2840.63,2633.3 -3653.24,4676.16 -360.38,905.31 -620.05,1873.9 -780.99,2900.87 -131.32,838.28 -198.46,1717.02 -202.41,2635.25z"/></g><path fill="none" stroke="currentColor" stroke-width="700" stroke-linecap="round" d="M20650 24600Q19400 26300 20450 28000M30980 24600Q32230 26300 31180 28000"/></svg><div><div class="big num">12</div><div class="what"><span class="oa">older adults</span> over 50, mean age 65.7. About 1.25 hours over two days.</div></div></div>
+      </div>
+      <p>Our study runs in four steps:</p>
+      <ol class="steps">
+        <li><b>VLA selection.</b> Before the study, we compare four candidate VLAs on 10 tabletop tasks and pick the best performer for the user study.</li>
+        <li><b>Phase 1: Commanding a VLA.</b> Participants complete tasks in two ways: doing them by hand, and verbally instructing the robot to do them.</li>
+        <li><b>Phase 2: Teaching a VLA.</b> Participants teach the robot new tasks with two interfaces, GELLO and a VR controller, giving five demonstrations per task with each interface.</li>
+        <li><b>Post-study survey and interview.</b> We collect user surveys after each phase and conduct a short verbal interview at the end of the in-person session. Later, participants watch the robot perform the tasks it has learned from their own demonstrations and rate its behavior.</li>
+      </ol>
+      <h3 class="subblock">Choosing the VLA.</h3>
+      <p>We fine-tuned four candidates (SmolVLA, X-VLA, π<sub>0.5</sub> and GR00T N1) on 10 tabletop tasks with 50 expert demonstrations each, paired with language instructions crowdsourced on Amazon Mechanical Turk. The models were then evaluated on the robot with 20 held-out instructions per task. X-VLA and GR00T N1 showed high variance in early experiments and were eliminated. The remaining two performed comparably, with π<sub>0.5</sub> outperforming SmolVLA by an average absolute margin of 2.6% across the 10 tasks, so we used π<sub>0.5</sub> for the study.</p>
+      <figure class="fig-narrow">
+        <div class="frame">
+          <img src="assets/img/vla-selection.webp" width="985" height="938" loading="lazy"
+               alt="Pipeline for selecting the VLA: expert demonstrations and crowdsourced language instructions are used to train and evaluate candidate models, and the winner is used in the user study. Ten circular thumbnails show the pre-training tasks; close-drawer and toy-in-drawer are outlined in yellow.">
+        </div>
+        <figcaption><b>VLA selection.</b> The two Phase 1 tasks are part of the pre-training set and are outlined in yellow.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="phase1">
+  <div>
+    <div class="tagline">Phase 1: Commanding a VLA.</div>
+    <div class="prose">
+      <p>Each participant completes the same tabletop task in two ways, <span class="human">A: by hand</span>, and <span class="robot">B: by commanding the VLA-controlled robot to do the task</span>. </p>
+
+      <div class="tabs" role="tablist" aria-label="Phase 1 task">
+        <button role="tab" id="tab-drawer" aria-controls="panel-drawer" aria-selected="true">close-drawer</button>
+        <button role="tab" id="tab-toy" aria-controls="panel-toy" aria-selected="false">toy-in-drawer</button>
+      </div>
+      <div class="pair" id="panel-drawer" role="tabpanel" aria-labelledby="tab-drawer">
+        <figure class="clip">
+          <div class="vid"><div class="grps" aria-label="Performed by younger adults and older adults"><span class="grp ya"><svg class="gi" aria-hidden="true"><use href="#ico-ya"/></svg>YA</span><span class="grp oa"><svg class="gi" aria-hidden="true"><use href="#ico-oa"/></svg>OA</span></div>
+            <video data-loop muted playsinline preload="metadata" poster="assets/video/p1-manual-close-drawer.jpg" width="746" height="600" src="assets/video/p1-manual-close-drawer.mp4" aria-label="A hand reaches in from the right and pushes the open drawer shut."></video>
+          </div>
+          <figcaption><span class="tag h">A:</span>user by hand</figcaption>
+        </figure>
+        <figure class="clip">
+          <div class="vid"><div class="grps" aria-label="Performed by younger adults and older adults"><span class="grp ya"><svg class="gi" aria-hidden="true"><use href="#ico-ya"/></svg>YA</span><span class="grp oa"><svg class="gi" aria-hidden="true"><use href="#ico-oa"/></svg>OA</span></div>
+            <video data-loop muted playsinline preload="metadata" poster="assets/video/p1-robot-close-drawer.jpg" width="746" height="600" src="assets/video/p1-robot-close-drawer.mp4" aria-label="The robot arm moves to the open drawer and pushes it shut."></video>
+            <p class="say"><span class="who-says">User:</span> &ldquo;Hey robot, can you please close the drawer?&rdquo;</p>
+          </div>
+          <figcaption><span class="tag r">B:</span>commanding the robot</figcaption>
+        </figure>
+      </div>
+      <div class="pair" id="panel-toy" role="tabpanel" aria-labelledby="tab-toy" hidden>
+        <figure class="clip">
+          <div class="vid"><div class="grps" aria-label="Performed by younger adults"><span class="grp ya"><svg class="gi" aria-hidden="true"><use href="#ico-ya"/></svg>YA</span></div>
+            <video data-loop muted playsinline preload="none" poster="assets/video/p1-manual-toy-in-drawer.jpg" width="746" height="600" src="assets/video/p1-manual-toy-in-drawer.mp4" aria-label="A hand picks up the panda toy, places it in the open drawer and pushes the drawer shut."></video>
+          </div>
+          <figcaption><span class="tag h">A:</span>user by hand</figcaption>
+        </figure>
+        <figure class="clip">
+          <div class="vid"><div class="grps" aria-label="Performed by younger adults"><span class="grp ya"><svg class="gi" aria-hidden="true"><use href="#ico-ya"/></svg>YA</span></div>
+            <video data-loop muted playsinline preload="none" poster="assets/video/p1-robot-toy-in-drawer.jpg" width="746" height="600" src="assets/video/p1-robot-toy-in-drawer.mp4" aria-label="The robot arm picks up the panda toy, places it in the open drawer and pushes the drawer shut."></video>
+            <p class="say"><span class="who-says">User:</span> &ldquo;Robot, can you pick up the panda and place it in the drawer then close it?&rdquo;</p>
+          </div>
+          <figcaption><span class="tag r">B:</span>commanding the robot</figcaption>
+        </figure>
+      </div>
+      <p class="caption grid-caption"><b>Commanding vs. doing:</b> the same task done by hand and by instructing the robot. <span class="grp ya inline"><svg class="gi" aria-hidden="true"><use href="#ico-ya"/></svg>YA</span> and <span class="grp oa inline"><svg class="gi" aria-hidden="true"><use href="#ico-oa"/></svg>OA</span> mark which age groups perform each task: <span class="ya">younger adults</span> do both tasks, <span class="oa">older adults</span> do only one task.</p>
+
+      <h2>How reliably did the VLA follow instructions?</h2>
+      <div class="tiles">
+        <div class="tile r"><div class="big num">95.8<small>%</small></div><div class="what">success on close-drawer, <span class="ya">younger adults</span></div></div>
+        <div class="tile r"><div class="big num">83.3<small>%</small></div><div class="what">success on close-drawer, <span class="oa">older adults</span></div></div>
+        <div class="tile r"><div class="big num">16.7<small>%</small></div><div class="what">success on toy-in-drawer, <span class="ya">younger adults</span></div></div>
+      </div>
+      <p>General users can successfully command a robot through a VLA, but its reliability varies substantially across tasks. Despite the diverse language instructions users give, the VLA achieves high success on the simpler close-drawer task for both <span class="ya">younger adults</span> and <span class="oa">older adults</span>. For <span class="ya">younger adults</span>, who do both tasks, its performance drops sharply on the longer toy-in-drawer task, and the difference between the two tasks is significant (exact McNemar test, p&nbsp;&lt;&nbsp;.001).</p>
+      <p>The failures trace back to small changes in the scene between the user study sessions, which lead to out-of-distribution errors for the VLA: in many failed trials the VLA cannot get the panda toy completely into the open drawer, and it falls onto the table. This shows how brittle even the best VLA models remain after fine-tuning on task demonstrations.</p>
+
+      <h2>What did users prefer?</h2>
+      <p>Our subjective measures show that users consistently favor doing these tabletop tasks by hand over instructing the robot through the VLA.</p>
+      <p><b>Time.</b> Both populations spend substantially more time instructing the robot than performing the same tasks manually: 3.75 vs. 1.98 min for <span class="ya">younger adults</span> (Wilcoxon signed-rank, W&nbsp;=&nbsp;18.00, p&nbsp;&lt;&nbsp;.001, r&nbsp;=&nbsp;.88) and 2.25 vs. 0.80 min for <span class="oa">older adults</span> (paired t-test, t&nbsp;=&nbsp;7.74, p&nbsp;&lt;&nbsp;.001, d&nbsp;=&nbsp;2.23). The tabletop tasks commonly used with current VLAs are relatively simple for humans: participants complete them much faster themselves, and more reliably. Without repeated task execution, or settings where direct manipulation is difficult for the user, the gain from delegating these tasks to a VLA is not yet evident.</p>
+      <p><b>Workload.</b> Both groups report significantly higher workload (NASA-TLX) when instructing the robot: 4.35 vs. 3.05 for <span class="ya">younger adults</span> (F(1,&nbsp;25.0)&nbsp;=&nbsp;5.93, p&nbsp;&lt;&nbsp;.05) and 3.58 vs. 2.07 for <span class="oa">older adults</span> (F(1,&nbsp;11.0)&nbsp;=&nbsp;8.92, p&nbsp;&lt;&nbsp;.05). The tasks are relatively simple to perform manually, whereas instructing a VLA requires users to formulate language commands, a novel interaction that requires additional effort.</p>
+      <p><b>Trust.</b> Both groups also report significantly lower trust (Trust Perception Scale-HRI) when instructing the robot: 48.27 vs. 65.60 for <span class="ya">younger adults</span> (F(1,&nbsp;23.0)&nbsp;=&nbsp;17.55, p&nbsp;&lt;&nbsp;.001) and 70.18 vs. 95.00 for <span class="oa">older adults</span> (F(1,&nbsp;14.0)&nbsp;=&nbsp;8.18, p&nbsp;&lt;&nbsp;.05). Doing the task manually gives users full control over its execution. Instructing a VLA requires them to rely on the model to understand their intent from language and to control the robot correctly.</p>
+
+      <div class="takeaway">
+        <ul class="rq-list">
+          <li><span class="rq">RQ1</span><div><b>How effectively can general users command VLA models to perform everyday tabletop manipulation tasks?</b><br>General users can successfully command a robot through a VLA, but its reliability varies substantially across tasks: 95.8% success on close-drawer for <span class="ya">younger adults</span> and 83.3% for <span class="oa">older adults</span>, against 16.7% on the longer toy-in-drawer task.</div></li>
+          <li><span class="rq">RQ2</span><div><b>Do general users prefer instructing a robot to perform standard tabletop manipulation tasks or doing the tasks themselves?</b><br>They prefer doing the tasks themselves. In both age groups, instructing the robot takes longer, requires more effort, and is trusted less.</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="phase2">
+  <div>
+    <div class="tagline">Phase 2: Teaching a VLA.</div>
+    <div class="prose">
+      <p>Participants teach the robot new tasks by teleoperating it with two interfaces - <strong>GELLO</strong> is a leader-follower whole body control setup, <strong>VR</strong> is a handheld Meta Quest with end-effector control setup. We then fine-tune a separate π<sub>0.5</sub> model for each person and each interface, and evaluate trained policies 10 times for each task using language instructions given by the participants.</p>
+
+      <div class="tabs" role="tablist" aria-label="Phase 2 task">
+        <button role="tab" id="tab-basket" aria-controls="panel-basket" aria-selected="true">toy-in-basket</button>
+        <button role="tab" id="tab-bowl" aria-controls="panel-bowl" aria-selected="false">block-in-bowl</button>
+      </div>
+      <div class="pair" id="panel-basket" role="tabpanel" aria-labelledby="tab-basket">
+        <figure class="clip">
+          <div class="vid"><div class="grps" aria-label="Performed by younger adults and older adults"><span class="grp ya"><svg class="gi" aria-hidden="true"><use href="#ico-ya"/></svg>YA</span><span class="grp oa"><svg class="gi" aria-hidden="true"><use href="#ico-oa"/></svg>OA</span></div>
+            <video data-loop muted playsinline preload="metadata" poster="assets/video/p2-gello-toy-in-basket.jpg" width="960" height="540" src="assets/video/p2-gello-toy-in-basket.mp4" aria-label="A user, face blurred, moves the GELLO leader arm and the robot picks up a soft toy and places it in a basket."></video>
+          </div>
+          <figcaption><span class="tag">A:</span>teaching with GELLO</figcaption>
+        </figure>
+        <figure class="clip">
+          <div class="vid"><div class="grps" aria-label="Performed by younger adults and older adults"><span class="grp ya"><svg class="gi" aria-hidden="true"><use href="#ico-ya"/></svg>YA</span><span class="grp oa"><svg class="gi" aria-hidden="true"><use href="#ico-oa"/></svg>OA</span></div>
+            <video data-loop muted playsinline preload="metadata" poster="assets/video/p2-vr-toy-in-basket.jpg" width="960" height="540" src="assets/video/p2-vr-toy-in-basket.mp4" aria-label="A user, face blurred, holds a VR controller and the robot picks up a soft toy and places it in a basket."></video>
+          </div>
+          <figcaption><span class="tag">B:</span>teaching with VR</figcaption>
+        </figure>
+      </div>
+      <div class="pair" id="panel-bowl" role="tabpanel" aria-labelledby="tab-bowl" hidden>
+        <figure class="clip">
+          <div class="vid"><div class="grps" aria-label="Performed by younger adults"><span class="grp ya"><svg class="gi" aria-hidden="true"><use href="#ico-ya"/></svg>YA</span></div>
+            <video data-loop muted playsinline preload="none" poster="assets/video/p2-gello-block-in-bowl.jpg" width="960" height="540" src="assets/video/p2-gello-block-in-bowl.mp4" aria-label="A user, face blurred, moves the GELLO leader arm and the robot picks up a yellow block and places it in a bowl."></video>
+          </div>
+          <figcaption><span class="tag">A:</span>teaching with GELLO</figcaption>
+        </figure>
+        <figure class="clip">
+          <div class="vid"><div class="grps" aria-label="Performed by younger adults"><span class="grp ya"><svg class="gi" aria-hidden="true"><use href="#ico-ya"/></svg>YA</span></div>
+            <video data-loop muted playsinline preload="none" poster="assets/video/p2-vr-block-in-bowl.jpg" width="960" height="540" src="assets/video/p2-vr-block-in-bowl.mp4" aria-label="A user, face blurred, holds a VR controller and the robot picks up a yellow block and places it in a bowl."></video>
+          </div>
+          <figcaption><span class="tag">B:</span>teaching with VR</figcaption>
+        </figure>
+      </div>
+      <p class="caption grid-caption"><b>Teaching by demonstration:</b> example teleoperated demonstrations for each task and interface. <span class="grp ya inline"><svg class="gi" aria-hidden="true"><use href="#ico-ya"/></svg>YA</span> and <span class="grp oa inline"><svg class="gi" aria-hidden="true"><use href="#ico-oa"/></svg>OA</span> mark which age groups perform each task: <span class="ya">younger adults</span> do both tasks, <span class="oa">older adults</span> do only one task.</p>
+
+      <h2>How well did users teach the VLA?</h2>
+      <div class="tiles">
+        <div class="tile"><div class="big num">74.8<small>%</small> <span class="vs">vs</span> 60.2<small>%</small></div><div class="what">trained-policy success, GELLO vs. VR, <span class="ya">younger adults</span></div></div>
+        <div class="tile"><div class="big num">75.2<small>%</small> <span class="vs">vs</span> 59.8<small>%</small></div><div class="what">trained-policy success, toy-in-basket vs. block-in-bowl, <span class="ya">younger adults</span></div></div>
+        <div class="tile"><div class="big num">0.50 <span class="vs">vs</span> 2.25</div><div class="what">failed demonstrations, toy-in-basket vs. block-in-bowl, <span class="ya">younger adults</span></div></div>
+      </div>
+      <p>How well teaching works depends more on the task being taught than on the interface used to give the demonstrations.</p>
+      <p><b>No significant difference between the interfaces.</b> We find no significant difference in trained-policy success between GELLO and VR for either age group: 74.79% vs. 60.21% for <span class="ya">younger adults</span> (F(1,&nbsp;25.0)&nbsp;=&nbsp;4.22, p&nbsp;=&nbsp;.051) and 62.50% vs. 69.17% for <span class="oa">older adults</span> (F(1,&nbsp;11.0)&nbsp;=&nbsp;0.33, p&nbsp;=&nbsp;.580). This suggests that the two interfaces let users provide demonstration data of similar quality for VLA training. Teaching time does not differ for <span class="ya">younger adults</span> either (17.57 min with GELLO, 18.65 min with VR; p&nbsp;=&nbsp;.128), though <span class="oa">older adults</span> take longer with VR (16.05 vs. 13.58 min; &chi;&sup2;(1)&nbsp;=&nbsp;8.58, p&nbsp;&lt;&nbsp;.005).</p>
+      <p><b>The task makes a large difference.</b> Block-in-bowl is the harder task, with little tolerance when grasping the block. <span class="ya">Younger adults</span> have significantly more failed demonstrations on it than on toy-in-basket (2.25 vs. 0.50 on average; z&nbsp;=&nbsp;&minus;3.94, p&nbsp;&lt;&nbsp;.001), and the policies trained on it succeed less often (59.79% vs. 75.21%; F(1,&nbsp;25.0)&nbsp;=&nbsp;9.75, p&nbsp;&lt;&nbsp;.005). Users struggle more when demonstrating a harder task, and the VLA trained on those demonstrations also performs worse on that task.</p>
+      <p><b>Age affects the demonstrations, but not significantly the outcome.</b> On the shared toy-in-basket task, <span class="oa">older adults</span> have more failed demonstrations than <span class="ya">younger adults</span> (2.25 vs. 0.50; z&nbsp;=&nbsp;2.77, p&nbsp;&lt;&nbsp;.01), yet the success of the policies trained on their data is not significantly different (F(1,&nbsp;34.0)&nbsp;=&nbsp;1.52, p&nbsp;=&nbsp;.227). This suggests that downstream learning performance does not vary substantially across age groups.</p>
+
+      <h2 id="interfaces">How did users perceive the two interfaces?</h2>
+      <p>Several subjective measures differ significantly between GELLO and VR, but the differences vary across measures and age groups. <span class="ya">Younger adults</span> report lower workload with GELLO and rate the behavior learned from GELLO demonstrations more favorably. <span class="oa">Older adults</span> rate GELLO as more usable and prefer it overall, both right after teaching (t&nbsp;=&nbsp;&minus;2.36, p&nbsp;&lt;&nbsp;.05, d&nbsp;=&nbsp;&minus;.68) and after watching the learned behaviors (W&nbsp;=&nbsp;10.00, p&nbsp;&lt;&nbsp;.05, r&nbsp;=&nbsp;&minus;.74). <span class="ya">Younger adults</span> show no significant preference at either point (p&nbsp;=&nbsp;.783 and p&nbsp;=&nbsp;.082).</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Measure</th><th>Group</th><th class="n">GELLO</th><th class="n">VR</th><th>Difference</th></tr></thead>
+          <tbody>
+            <tr><td>Policy success rate (%)</td><td><span class="ya">Younger</span></td><td class="n">74.79</td><td class="n">60.21</td><td class="sig">n.s. (p = .051)</td></tr>
+            <tr><td></td><td><span class="oa">Older</span></td><td class="n">62.50</td><td class="n">69.17</td><td class="sig">n.s. (p = .580)</td></tr>
+            <tr><td>Teaching time (min)</td><td><span class="ya">Younger</span></td><td class="n">17.57</td><td class="n">18.65</td><td class="sig">n.s. (p = .128)</td></tr>
+            <tr><td></td><td><span class="oa">Older</span></td><td class="n">13.58</td><td class="n">16.05</td><td class="sig">p &lt; .005</td></tr>
+            <tr><td>Workload (NASA-TLX) <svg class="arr" viewBox="0 0 10 14" role="img" aria-label="lower is better"><title>lower is better</title><path d="M5 1.500v11M1.500 9l3.500 3.500L8.500 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></td><td><span class="ya">Younger</span></td><td class="n">5.82</td><td class="n">6.94</td><td class="sig">p &lt; .05</td></tr>
+            <tr><td>Usability (SUS) <svg class="arr" viewBox="0 0 10 14" role="img" aria-label="higher is better"><title>higher is better</title><path d="M5 12.500v-11M1.500 5l3.500-3.500L8.500 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></td><td><span class="ya">Younger</span></td><td class="n">74.90</td><td class="n">73.23</td><td class="sig">n.s.</td></tr>
+            <tr><td></td><td><span class="oa">Older</span></td><td class="n">82.50</td><td class="n">72.50</td><td class="sig">p &lt; .05</td></tr>
+            <tr><td>Rating of the learned behavior</td><td><span class="ya">Younger</span></td><td class="n">3.77</td><td class="n">3.07</td><td class="sig">p &lt; .05</td></tr>
+            <tr><td></td><td><span class="oa">Older</span></td><td class="n">4.27</td><td class="n">3.85</td><td class="sig">n.s. (p = .154)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>No subjective measure favors one interface in both age groups. As with the objective results, the subjective evaluations suggest that the choice of teaching interface is not a major factor in users' overall teaching experience.</p>
+
+      <h2 id="phase3">How long are users willing to teach the robot?</h2>
+      <p>After Phase 2, <span class="ya">younger adults</span> pick the interface they prefer and teach a new task, bowl-on-plate, for as long as they want, up to 30 minutes.</p>
+      <div class="tiles">
+        <div class="tile"><div class="big num">7.44 <small>min</small></div><div class="what">average time <span class="ya">younger adults</span> spend teaching</div></div>
+        <div class="tile"><div class="big num">10.0 <small>demos</small></div><div class="what">average number of demonstrations <span class="ya">younger adults</span> provide</div></div>
+      </div>
+      <p>When given the opportunity to continue teaching, <span class="ya">younger adults</span> willingly spend an average of 7.44 min (SD&nbsp;=&nbsp;6.47, Mdn&nbsp;=&nbsp;5.70) teaching and provide an average of 10.0 demonstrations (SD&nbsp;=&nbsp;10.04, Mdn&nbsp;=&nbsp;6.00). Although users prefer performing the Phase 1 tasks themselves over commanding the robot, they are still willing to invest non-trivial time and effort in teaching the VLA.</p>
+
+      <div class="takeaway">
+        <ul class="rq-list">
+          <li><span class="rq">RQ3</span><div><b>How effectively can general users teach new tasks to VLA models through different interfaces?</b><br>Teaching effectiveness depends more on the task than on the interface. GELLO and VR lead to trained policies with no significant difference in success for either age group, while the harder block-in-bowl task causes more failed demonstrations and lower policy success. <span class="oa">Older adults</span> fail more demonstrations than <span class="ya">younger adults</span>, but their trained policies succeed at a comparable rate.</div></li>
+          <li><span class="rq">RQ4</span><div><b>What are users' subjective perceptions of different robot teaching interfaces, and how much time and effort are they willing to spend teaching a VLA?</b><br>Where a subjective difference is significant it favors GELLO, but no measure favors one interface in both age groups. When free to continue, <span class="ya">younger adults</span> willingly keep teaching for 7.44 min and 10.0 demonstrations on average.</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="results">
+  <div>
+    <div class="tagline">Key Results.</div>
+    <div class="prose">
+      <figure>
+        <div class="frame">
+          <img src="assets/img/results.svg" width="504" height="198" loading="lazy"
+               alt="Eight bar charts of normalized scores. Phase 1: workload is higher for verbal instruction than manual for younger and for older adults; VLA success is far higher on close-drawer than toy-in-drawer. Phase 2: younger adults' workload is higher with VR than GELLO; older adults fail more demonstrations than younger adults on toy-in-basket; younger adults fail more on block-in-bowl than toy-in-basket. Post-training: success on toy-in-basket does not differ significantly between younger and older adults; for younger adults success is higher on toy-in-basket than block-in-bowl.">
+        </div>
+        <figcaption><b>Summary across the study.</b> Bars show normalized mean ± SEM. * p&nbsp;&lt;&nbsp;.05, ** p&nbsp;&lt;&nbsp;.01, *** p&nbsp;&lt;&nbsp;.001, n.s. not significant. YA: <span class="ya">younger adults</span>. OA: <span class="oa">older adults</span>. Tests are computed on the unnormalized measures.</figcaption>
+      </figure>
+
+      <h3 class="subblock">Limitations.</h3>
+      <p>Our younger participants come mainly from a university campus and our older participants from retirement communities, which may not fully represent the broader population, especially in education and economic status. We focus on relatively simple tabletop manipulation tasks, which capture only a small subset of the activities users may want robotic help with. Participants also interact with the robot over a short period and see only one round of learning results. Longer-term and repeated interaction may change how users value commanding and teaching a VLA-controlled robot.</p>
+    </div>
+  </div>
+</section>
+
+<section id="cite">
+  <div>
+    <div class="prose">
+      <div class="bib" id="bibtex-box">
+        <div class="bib-title">BibTeX</div>
+        <button type="button" id="copy-bib">Copy</button>
+<pre id="bibtex">@inproceedings{gu2027vlauserstudy,
+  title     = {Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the
+               Utility of VLAs and Data Collection Interfaces for Diverse User Populations},
+  author    = {Gu, Weiwei and Rath, Prabin Kumar and Adireddi, Prabhath and Pangaonkar, Kartikay Milind and
+               Gupta, Anmol and Sah, Anant and Gottapu, Anudeep Sai and Gopalan, Nakul},
+  booktitle = {Proceedings of the ACM/IEEE International Conference on Human-Robot Interaction (HRI)},
+  year      = {2027}
+}</pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© Arizona State University | Page design adapted from the <a href="https://www.videomimic.net/" target="_blank" rel="noopener">VideoMimic</a> project page.</p>
+</footer>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
